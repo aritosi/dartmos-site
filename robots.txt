@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aritosi.github.io/dartmos-site/sitemap.xml
