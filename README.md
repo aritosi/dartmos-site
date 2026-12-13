@@ -1,6 +1,6 @@
 # Dartmos 官方网站
 
-Dartmos 的独立官网，部署在 GitHub Pages。纯静态 HTML/CSS，无构建步骤、无后端、无 Cookie。
+Dartmos 的官网部署镜像，源文件维护在 `aritosi/Dartmos` 主仓库的 `website/` 目录。纯静态 HTML/CSS，无构建步骤、无后端、无 Cookie。
 
 ## 线上地址
 
@@ -11,7 +11,7 @@ Dartmos 的独立官网，部署在 GitHub Pages。纯静态 HTML/CSS，无构�
 
 ## 部署
 
-仓库 `aritosi/dartmos-site` 的 `main` 分支根目录直接作为 GitHub Pages 源。推送 `main` 后由 Pages 自动构建。
+本仓库的 `main` 分支根目录直接作为 GitHub Pages 源。同步主仓库 `website/` 后推送 `main`，Pages 自动构建。
 
 ```bash
 git add .
