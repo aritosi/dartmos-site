@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 — Dartmos</title>
-<meta name="description" content="Dartmos 隐私政策：说明本机存储的学习数据、可选的 iCloud 同步、小方助手直连 DeepSeek 时发送的内容，以及你的删除与查询权利。">
+<meta name="description" content="Dartmos（达通茅斯）隐私政策 v2.0：本地优先、零账号体系、零广告追踪、API Key 硬件级钥匙串隔离、私有 iCloud 自主掌控，以及你的查阅、导出与删除权利。">
 <link rel="canonical" href="https://aritosi.github.io/dartmos-site/privacy/">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/dartmos-icon.png">
 <link rel="stylesheet" href="../assets/site.css">
@@ -31,8 +31,9 @@
         <a href="../#features">功能</a>
         <a href="../#membership">会员</a>
         <a href="../support/">支持</a>
-        <a href="../privacy/" aria-current="page">隐私</a>
+        <a href="../privacy/" aria-current="page">隐私政策</a>
         <a href="../terms/">用户协议</a>
+        <a href="../content/">内容与 AI 说明</a>
       </nav>
     </details>
   </div>
@@ -41,12 +42,13 @@
 
   <section class="page-hero">
     <div class="wrap">
-      <p class="eyebrow">隐私政策</p>
+      <p class="eyebrow">隐私政策 · v2.0</p>
       <h1>隐私政策</h1>
-      <p class="lede">Dartmos 默认把学习记录留在你的设备上；iCloud 同步由你主动开启；小方助手的请求由你的设备直接发给你自己的 DeepSeek 账号。</p>
+      <p class="lede">本隐私政策依据《中华人民共和国个人信息保护法》《数据安全法》《网络安全法》及 Apple App Store 隐私规范制定，旨在向你清晰、透明地说明 Dartmos（达通茅斯）如何处理与保护你的信息。</p>
       <div class="page-meta">
-        <span>生效日期：2026-12-06</span>
-        <span>适用产品：Dartmos iOS 应用（1.0.0）及本官网</span>
+        <span>政策版本：v2.0</span>
+        <span>更新并生效日期：2026-12-16</span>
+        <span>适用产品：Dartmos 原生 iOS 应用（1.0）及本官网</span>
         <span>联系邮箱：<a href="mailto:breezeka@qq.com">breezeka@qq.com</a></span>
       </div>
     </div>
@@ -55,191 +57,103 @@
   <div class="wrap legal-layout">
     <nav class="toc" aria-label="目录">
       <p>目录</p>
-      <a href="#controller">一、控制者与联系方式</a>
-      <a href="#scope">二、适用范围与账号</a>
-      <a href="#local">三、保存在本机的信息</a>
-      <a href="#sensitive">四、敏感的本机信息</a>
-      <a href="#assistant">五、小方助手与 DeepSeek</a>
-      <a href="#icloud">六、iCloud 同步</a>
-      <a href="#backup">七、导出与导入备份</a>
-      <a href="#purchase">八、会员购买</a>
-      <a href="#discover">九、发现内容与外部主机</a>
-      <a href="#events">十、本机事件记录</a>
-      <a href="#permissions">十一、设备权限</a>
-      <a href="#feedback">十二、反馈邮件</a>
-      <a href="#third-parties">十三、第三方服务清单</a>
-      <a href="#deletion">十四、删除与留存</a>
-      <a href="#security">十五、安全</a>
-      <a href="#cross-border">十六、跨境处理</a>
-      <a href="#minors">十七、未成年人</a>
-      <a href="#changes">十八、政策更新与你的权利</a>
+      <a href="#p1">一、引言与适用范围</a>
+      <a href="#p2">二、收集与本地处理清单</a>
+      <a href="#p3">三、系统权限调用说明</a>
+      <a href="#p4">四、小方助手与第三方接口</a>
+      <a href="#p5">五、iCloud 同步与本机备份</a>
+      <a href="#p6">六、应用内购买与支付安全</a>
+      <a href="#p7">七、存储期限与安全保护</a>
+      <a href="#p8">八、你的管理、导出与删除权</a>
+      <a href="#p9">九、未成年人信息保护</a>
+      <a href="#p10">十、政策修订与通知</a>
+      <a href="#p11">十一、联系方式与申诉渠道</a>
     </nav>
 
     <div class="legal-body">
 
       <div class="callout">
-        <p><strong>三件需要先知道的事。</strong></p>
-        <p>一、Dartmos 没有账号体系，绝大多数信息默认只写进你设备上的应用存储；本机存储未加密，请用设备锁屏保护它。</p>
-        <p>二、iCloud 同步面向永久会员、默认关闭，只有你在设置中主动开启后，才会把学习记录写入你自己的 Apple CloudKit 私有数据库；它不是端到端加密。</p>
-        <p>三、小方助手不是 Dartmos 的服务器中转服务。你填入自己的 DeepSeek API Key 后，请求从你的设备直连 <code>api.deepseek.com</code>，发送的内容按 DeepSeek 的政策被处理。</p>
+        <p><strong>核心摘要（四件事先说清楚）</strong></p>
+        <p><strong>1. 本地优先、零账号体系：</strong>无需注册登录即可学习，所有课程进度、日记心得、收藏与卡组默认仅保存在你的本机安全沙盒。</p>
+        <p><strong>2. 零广告追踪、零画像出售：</strong>不收集 IDFA 设备广告标识符，不接入任何第三方广告、统计埋点或跨应用追踪 SDK。</p>
+        <p><strong>3. API Key 硬件级钥匙串隔离：</strong>若使用小方助手，DeepSeek API Key 仅存本机不可同步钥匙串（Keychain），绝不写入备份或云端。</p>
+        <p><strong>4. 私有 iCloud 自主掌控：</strong>iCloud 同步默认关闭，开启后数据仅写入你个人 Apple ID 私有空间，开发者无任何访问权限。</p>
       </div>
 
-      <h2 id="controller">一、控制者与联系方式</h2>
-      <p>本政策适用于 Dartmos iOS 应用（版本 1.0.0，iPhone，iOS 15 或更高版本）以及本官网。个人信息处理者为 <strong>Dartmos 个人开发者</strong>。开发者与销售方的最终身份以你下载版本的 App Store 产品页所示为准。</p>
-      <p>如对本政策有疑问，或希望查阅、更正、复制、删除个人信息，或撤回某项同意，请发送邮件至 <a href="mailto:breezeka@qq.com">breezeka@qq.com</a>。为确认请求由本人或授权人提出，我们可能要求提供与请求相称的说明，请勿发送与请求无关的证件、密码或 API Key。</p>
-      <p>本政策自 2026-12-06 起生效。</p>
+      <h2 id="p1">一、引言、适用范围与个人信息处理者</h2>
+      <p>Dartmos（中文名「达通茅斯」，以下简称「本应用」或「我们」）是一款面向零基础 AI 学习者的交互式知识学习软件。本隐私政策适用于你通过 iOS 客户端使用本应用提供的全部课程学习、知识复习、学习档案、播客朗读、小方助手、iCloud 同步、本机备份及会员服务，以及本官方网站。</p>
+      <p>本应用的个人信息处理者为 <strong>Dartmos 独立开发团队（Dartmos 个人开发者）</strong>。开发者与销售方的最终身份以你下载版本的 App Store 产品页所示为准。如你对本政策有任何疑问、意见或行使个人信息权利的请求，可通过电子邮箱 <a href="mailto:breezeka@qq.com">breezeka@qq.com</a> 或应用内「设置 → 帮助与反馈」联系我们，我们将在 <strong>15 个工作日内</strong>核验并回复。</p>
 
-      <h2 id="scope">二、适用范围与账号</h2>
-      <p>Dartmos 不设账号体系，不要求注册或登录，也不需要手机号、邮箱或第三方社交账号即可使用课程、练习与学习记录功能。因此，Dartmos 没有开发者账号，也没有可用于跨设备识别你的账号标识，无法凭账号为你找回数据。</p>
-      <p>本政策不适用于你通过外部链接访问的第三方网站或服务，例如 App 内以浏览器打开的小红书页面、Apple 的退款页面、DeepSeek 的开放平台，这些服务各自适用其隐私政策。</p>
-      <p>本官网是静态页面，由 GitHub Pages 托管。访问本站时，GitHub 可能按其中隐私声明记录 IP 地址、请求时间与浏览器信息等常规服务器日志；本站不设置 Cookie，也不加载统计或广告脚本。</p>
-
-      <h2 id="local">三、保存在本机的信息</h2>
-      <p>以下信息保存在应用自己的本机存储中，用于恢复进度、展示学习记录、记住偏好，以及运行你主动启用的功能。它们不会因为日常使用而自动上传到开发者服务器。</p>
-      <table>
-        <thead>
-          <tr><th>类别</th><th>内容</th><th>用途</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>学习进度</td><td>课程与关卡完成状态、答题结果、错题复习队列、经验与学习卡、证书编号</td><td>继续学习、复习与展示学习记录</td></tr>
-          <tr><td>日记与心得</td><td>日记、日历心得、签到与学习时长</td><td>记录学习过程并在应用内回看</td></tr>
-          <tr><td>个人资料</td><td>昵称、个人简介、头像（以 base64 形式保存）、身份卡</td><td>应用内展示；均为可选填写</td></tr>
-          <tr><td>收藏与内容</td><td>收藏的文章与条目、搜索历史、发现页浏览历史</td><td>快速回到看过的内容</td></tr>
-          <tr><td>卡组与作品</td><td>个人卡组、学习作品与相关字段</td><td>组织复习材料与产出</td></tr>
-          <tr><td>偏好与外观</td><td>每日目标、学习提醒设置、深浅色与阅读排版、语言选择</td><td>按你的习惯呈现界面与提醒</td></tr>
-          <tr><td>问卷与引导</td><td>首次启动与新手引导标记、问卷回答</td><td>决定是否展示引导、调整推荐</td></tr>
-          <tr><td>同步元数据</td><td>CloudKit accountId、随机生成的 deviceId、同步时间等标记</td><td>仅在开启 iCloud 同步后用于合并记录</td></tr>
-          <tr><td>自动备份与崩溃隔离副本</td><td>导入前生成的本机自动备份、异常数据隔离副本</td><td>在导入出错时保留可回退的副本</td></tr>
-        </tbody>
-      </table>
-      <p>你可以不填写昵称、简介、头像等可选资料，这不影响课程学习。上述信息可随卸载应用或清除应用数据而删除，删除后无法由我们恢复。</p>
-      <p>我们不收集用于识别或追踪的设备广告标识符，不读取通讯录，不获取定位，不投放广告，不使用跨应用或跨网站追踪。</p>
-
-      <h2 id="sensitive">四、敏感的本机信息</h2>
-      <p>以下几类信息比其他记录更敏感，请特别留意它们的保存方式：</p>
+      <h2 id="p2">二、我们收集和在本地处理的信息清单</h2>
+      <p>本应用坚持「最小必要」与「本地优先」原则。本应用不设服务端用户账号体系，绝大多数数据仅在你的设备本地生成与保存，不会自动回传至开发者服务器：</p>
       <ul>
-        <li><strong>DeepSeek API Key。</strong>你填入的 Key 由应用保存在 WebView 的 localStorage 或 sessionStorage 中，<strong>可能以明文形式</strong>存储。应用没有使用系统钥匙串（Keychain），也没有为这些本地数据做加密。</li>
-        <li><strong>助手对话。</strong>完整对话保存在本机，最多保留 60 条，不会自动过期。</li>
-        <li><strong>会员权益缓存。</strong>本机缓存中包含 Apple 提供的交易凭证（JWS）与交易 ID 等字段，用于在离线时显示权益；每次启动会用 StoreKit 复核。</li>
-        <li><strong>头像与身份卡。</strong>以 base64 文本形式嵌入本机记录。</li>
+        <li><strong>个人资料信息（本机存储）：</strong>你主动填写的昵称、个性签名及自选头像图片。该信息仅用于个人页面、结业证书及你主动生成的分享学习档案海报展示。</li>
+        <li><strong>学习行为与成长记录（本机存储）：</strong>关卡完成状态、答题错题记录、间隔重复复习队列、每日签到、学习热力图、学习心得日记、收藏夹、个人卡组及作品产出。</li>
+        <li><strong>偏好与外观设置（本机存储）：</strong>主题配色（云雾天青 / 纸墨点绛）、深浅色外观模式、触感反馈开关、学习提醒时间与播客朗读倍速。</li>
+        <li><strong>明确不收集的信息：</strong>我们不收集你的真实姓名、身份证件号、手机号码、精确地理位置、通讯录、短信记录、生物识别特征或设备广告标识符（IDFA），也不接入第三方商业广告或行为追踪 SDK。</li>
       </ul>
-      <p>因此，任何能解锁你设备并打开应用的人，都可能在应用内或通过设备备份看到这些内容。请为设备设置锁屏密码或生物识别，不要在共享或出借的设备上保存 API Key，也不要在助手对话或反馈中提交密码、证件号、银行卡等敏感信息。</p>
 
-      <h2 id="assistant">五、小方助手与 DeepSeek</h2>
-      <p>小方助手是可选功能。你没有填写 API Key 时，助手不会发起模型请求；一旦你填写并保存 Key 并发出提问，请求会从你的设备直接发送到 DeepSeek 的接口 <code>https://api.deepseek.com</code>。Dartmos 不中转这些请求，也没有自建服务器接收它们。</p>
-      <h3>保存或测试 Key 前的确认</h3>
-      <p>在保存或测试 API Key 之前，应用要求你主动勾选第三方共享确认。该确认记录保存在本机，不会随清除学习数据而删除；卸载应用或清除站点数据会移除。发送请求时不会再次弹出确认框。</p>
-      <h3>发送给 DeepSeek 的内容</h3>
+      <h2 id="p3">三、系统权限调用说明与管理方式</h2>
+      <p>本应用仅在你主动触发对应功能时向 iOS 系统申请必要权限，绝不在后台静默索取。你可随时前往系统「设置 → Dartmos」撤回任意授权，撤回后仅影响对应单项功能，不影响核心学习使用：</p>
       <ul>
-        <li>你输入的提问文本，以及作为上下文的最近对话（约 6000 字符、最多 13 条）；</li>
-        <li>你在应用内选定的学习材料或文章内容；</li>
-        <li>你附加的文件（单个不超过 20 MB）；</li>
-        <li>模型名称、思考深度、是否联网或读取链接等开关、系统提示词；</li>
-        <li>你的 API Key（以 Bearer 方式置于请求头）、请求来源的 IP 地址与 User-Agent。</li>
+        <li><strong>照片图库（读取 / 写入）：</strong>仅在你主动更换头像、向小方发送图片附件，或保存超清学习档案海报 / 结业证书至系统相册时使用；我们仅访问你单次选中的图片，不会遍历或上传你的相册。</li>
+        <li><strong>相机权限：</strong>仅在你主动拍照作为头像或学习提问附件时使用。</li>
+        <li><strong>文件与 iCloud 云盘目录授权：</strong>仅在你主动导入本机备份文件、导出备份文件，或自主选择 iCloud 云盘同步文件夹时，通过系统级安全作用域书签（Security-Scoped Bookmark）访问你明确选定的文件或目录。</li>
+        <li><strong>本地通知权限：</strong>仅在你开启每日学习提醒后，用于在设备本地按设定时间推送提醒，不涉及远程营销推送。</li>
+        <li><strong>运动传感器（Core Motion）：</strong>仅在页面可见时短暂读取设备微倾角，用于 3D 卡片光影与金属卡面交互，数据仅在内存实时计算，绝不落盘或上传。</li>
+        <li><strong>音频与锁屏媒体控制：</strong>仅在你开启文章或知识卡播客式朗读时激活系统语音会话，并支持锁屏与耳机线控播放控制。</li>
       </ul>
-      <p>附件会先通过 DeepSeek 的 Files API 上传，应用本机只保存返回的 file_id。应用当前没有调用 DeepSeek 的文件删除接口，因此无法在应用内删除已上传到 DeepSeek 的附件。</p>
-      <h3>DeepSeek 侧的处理</h3>
-      <p>上述内容一旦发出，即由 DeepSeek 按其自身的服务条款与隐私政策处理，包括留存期限、删除方式、计费与跨境传输。我们无法查看、导出或代为删除这些数据，也无法替你向 DeepSeek 提出删除请求。</p>
-      <p>在本机删除 API Key 只会阻止后续调用，<strong>不会删除已经发送给 DeepSeek 的内容</strong>。若你需要删除已发送的数据，请通过 DeepSeek 提供的渠道处理。请不要在助手对话或附件中提交你不希望离开设备的敏感信息。</p>
 
-      <h2 id="icloud">六、iCloud 同步</h2>
-      <p>iCloud 同步是永久会员可用的功能，<strong>默认关闭</strong>，只有你在设置中主动开启后才会生效。开启后，应用通过 Apple 的 CloudKit 将记录写入你自己的 iCloud 私有数据库，容器为 <code>iCloud.com.aritosi.dartmos</code>。数据由 Apple 按 iCloud 条款存储与处理；Dartmos 没有自建服务器接收这些记录。</p>
-      <p>同步涉及四类记录：</p>
+      <h2 id="p4">四、「小方 AI 助手」与第三方模型接口（重要提示）</h2>
+      <p>「小方 AI 助手」及关卡内追问属于完全可选的增强功能。如果你未配置 API Key，可正常使用全部离线课程、复习与档案功能，应用不会发起任何 AI 网络请求。</p>
+      <p>当你自愿配置个人 DeepSeek API Key 并在明确点击「发送」后，你输入的提问内容、所选上下文及主动附加的图片/文件，将直接通过 HTTPS 加密通道发送至 DeepSeek 官方接口（<code>api.deepseek.com</code>），不经过开发者中转服务器，开发者亦无法查看、留存或训练你的对话内容。</p>
       <ul>
-        <li><strong>进度</strong>：课程与关卡完成状态等学习进度；</li>
-        <li><strong>日记</strong>：个人资料、头像、卡组、日记、心得、搜索历史与发现历史；</li>
-        <li><strong>课程进度</strong>：按课程保存的进度记录，含作品相关字段；</li>
-        <li><strong>设置</strong>：偏好与外观等设置项。</li>
+        <li><strong>密钥隔离存储：</strong>你的 API Key 仅存储于本机不可同步的系统钥匙串（iOS Keychain，访问级别 <code>AfterFirstUnlockThisDeviceOnly</code>），不会写入学习档案、JSON 导出备份或 iCloud 云端同步。</li>
+        <li><strong>第三方隐私约束：</strong>直连 DeepSeek 官方接口产生的数据处理受 DeepSeek 隐私政策与服务条款约束。请勿在对话或附件中发送银行卡号、密码、身份证号、商业机密或其他高度敏感个人信息。</li>
+        <li><strong>端侧检索与朗读：</strong>应用内的课程搜索与播客语音朗读完全基于苹果端侧框架在本地完成，不向云端发送文本。</li>
       </ul>
-      <p>同步元数据中包含 CloudKit 的 accountId 与随机生成的 deviceId，用于识别记录来源并合并冲突，不包含你的姓名或邮箱。</p>
-      <p>需要注意三点：第一，CloudKit 私有数据库<strong>不是端到端加密</strong>，Apple 在技术上能够访问其中的数据；第二，在本机清除数据<strong>不会删除</strong>已经同步到 CloudKit 的记录；第三，卸载应用也<strong>不会删除</strong>云端记录。若要删除云端数据，请使用应用内提供的清除云端数据选项，或通过 iCloud 与 Apple 提供的管理方式处理。</p>
 
-      <h2 id="backup">七、导出与导入备份</h2>
-      <p>你可以在应用内主动导出 JSON 备份文件，并保存到你选择的位置（例如“文件”App 或本机目录）。导出内容包含个人资料、头像、笔记与心得、搜索历史、卡组、作品、收藏以及本机事件记录。</p>
-      <p>导出文件<strong>不包含</strong> API Key、完整助手对话和会员购买凭据。导入备份会覆盖当前本机记录，覆盖前应用会先生成一份本机自动备份，以便回退。</p>
-      <p>导出后的文件由你自行保管与删除，它不再受应用控制。请把备份文件放在你认为安全的位置，不要公开分享或上传到不受信任的服务。</p>
-
-      <h2 id="purchase">八、会员购买</h2>
-      <p>永久会员通过 Apple 的 StoreKit 2 完成支付，商品 ID 为 <code>com.aritosi.dartmos.member.lifetime</code>。这是一次性买断的非消耗型商品，不自动续费，不支持家庭共享，目前仅在中国大陆的 App Store 提供；具体价格以 App Store 结算页显示为准。</p>
-      <p>购买过程中，应用只接收 productId、transactionId、JWS 交易凭证、purchaseDate 与 environment 等字段，并将权益状态缓存在本机。应用不会把购买收据上传到开发者服务器。退款、撤销与账单争议由 Apple 按其政策处理；已购买的用户可在应用内使用“恢复购买”。</p>
-
-      <h2 id="discover">九、发现内容与外部主机</h2>
-      <p>发现页的内容默认全部内置在应用中，没有远端内容源。如果某个构建版本配置了远端内容地址（构建变量 <code>VITE_DISCOVER_FEED_URL</code>），应用会向该地址发起 GET 请求以获取公开的 JSON 内容，请求只携带一个 <code>since</code> 游标用于增量更新。</p>
-      <p>该请求的接收方能够看到你的 IP 地址与请求时间，但请求中不附带学习记录、API Key 或助手对话。文章封面图从 HTTPS 图片主机加载，图片主机同样能够看到你的 IP 地址。当前版本不在应用内嵌入视频播放器。</p>
-      <p>应用内可能提供指向小红书等外部页面的链接，点击后由系统浏览器或对应应用打开，其后的数据处理适用该平台的规则。</p>
-
-      <h2 id="events">十、本机事件记录</h2>
-      <p>应用在本机维护一份轻量事件记录（存储键 <code>dartmos-product-events-v1</code>），最多保存 500 条，每条包含事件名称、科目 ID 与发生时间，用于在应用内统计与排查功能使用情况。</p>
-      <p>这份记录不会自动外发，也不会上传到开发者服务器；它会包含在你主动导出的 JSON 备份中。应用当前没有为这份记录提供单独的开关或导出入口；清除学习数据不会删除它，卸载应用或清除站点数据会移除。</p>
-
-      <h2 id="permissions">十一、设备权限</h2>
-      <p>权限只在你执行相应操作时请求，你可以随时在 iOS 设置中关闭。拒绝可选权限会影响对应功能，但不影响基础课程学习。</p>
+      <h2 id="p5">五、iCloud 同步与本机备份的数据流向</h2>
+      <p>iCloud 同步默认关闭，仅在永久会员主动开启或手动点击「立即同步」时运行。同步范围仅限学习进度、心得日记、课程记录与偏好设置四类结构化数据；API Key 与完整 AI 对话记录不会上传云端。</p>
+      <p>当你使用具备 CloudKit 能力的官方版本时，同步数据保存在你个人 Apple ID 专属的私有 CloudKit 数据库中；当你通过系统文件夹授权使用 iCloud 云盘目录同步时，数据仅保存在你自主选定的 iCloud 云盘目录内。上述私有云端空间均由 Apple 加密托管，开发者无权限访问、查阅或修改。</p>
       <ul>
-        <li><strong>相机</strong>：为助手拍摄并附加图片。</li>
-        <li><strong>相册读取</strong>：选择头像、卡面、助手附件或反馈截图；应用只读取你选中的项目。</li>
-        <li><strong>相册写入</strong>：把课程证书图片保存到你的相册。</li>
-        <li><strong>运动与健身</strong>：驱动摇动宠物等动画效果。</li>
-        <li><strong>本地通知</strong>：按你的设置发送学习提醒。</li>
-        <li><strong>文件选择器</strong>：选择备份文件或助手附件。</li>
+        <li>本机导出备份会生成标准 JSON 文件并通过系统分享面板交由你自主保存，请妥善保管该文件。</li>
+        <li>导入本机备份前，应用会自动在本机保留回滚快照，且导入操作不会覆写你的 Apple App Store 会员购买权益。</li>
       </ul>
-      <p>应用不请求麦克风、通讯录、定位与广告追踪权限，也不使用远程推送。</p>
 
-      <h2 id="feedback">十二、反馈邮件</h2>
-      <p>应用内的反馈入口只在你的设备上生成一封系统邮件草稿，不会自动发送。你在邮件客户端中确认发送后，邮件会经由你使用的邮件服务商投递到 <a href="mailto:breezeka@qq.com">breezeka@qq.com</a>。一封反馈最多可附加 3 张截图。</p>
-      <p>邮件中包含你填写的内容、你的邮箱地址，以及邮件服务商与网络传输过程中附带的技术信息。我们仅在处理该反馈所需的期间保留这些邮件，处理完毕后会删除或按邮箱服务商的常规机制清理。</p>
+      <h2 id="p6">六、应用内购买与支付安全</h2>
+      <p>iOS 端 Dartmos Pro 永久会员交易完全通过 Apple App Store 与 StoreKit 2 系统框架完成。支付密码、绑定银行卡及账单信息均由 Apple 独立处理，开发者不会收集、接触或保存你的任何支付账户信息，仅在本地校验由 Apple 加密签名的非消耗型购买凭证状态。</p>
 
-      <h2 id="third-parties">十三、第三方服务清单</h2>
-      <table>
-        <thead>
-          <tr><th>服务</th><th>何时涉及</th><th>处理方</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>DeepSeek 开放平台 API</td><td>你填写 Key 并使用小方助手时</td><td>DeepSeek，按其条款处理</td></tr>
-          <tr><td>CloudKit / iCloud</td><td>你主动开启 iCloud 同步时</td><td>Apple</td></tr>
-          <tr><td>StoreKit 2 与 App Store</td><td>购买、恢复购买与权益校验时</td><td>Apple</td></tr>
-          <tr><td>iCloud Drive / 文件 App</td><td>你导出或导入备份时</td><td>Apple</td></tr>
-          <tr><td>系统邮件</td><td>你发送反馈邮件时</td><td>Apple 与你的邮件服务商</td></tr>
-          <tr><td>可选内容源与图片主机</td><td>构建配置了远端内容源时；加载文章封面时</td><td>对应主机运营方</td></tr>
-          <tr><td>小红书等外部链接</td><td>你点击外链时</td><td>对应平台</td></tr>
-          <tr><td>Apple 退款页面</td><td>你点击退款指引时</td><td>Apple</td></tr>
-          <tr><td>GitHub Pages（本官网）</td><td>你访问本官网时</td><td>GitHub，按其隐私声明处理常规服务器日志</td></tr>
-        </tbody>
-      </table>
-      <p>应用不含广告 SDK、第三方统计 SDK、远程推送服务与社交登录，也不进行跨应用追踪。</p>
-
-      <h2 id="deletion">十四、删除与留存</h2>
-      <p>你可以分别清理不同位置的数据：</p>
+      <h2 id="p7">七、存储期限与安全保护措施</h2>
+      <p>你的本机数据将持续保存在设备应用沙盒内，直至你主动在应用内清除数据或卸载本应用。我们采用以下技术措施保障数据安全：</p>
       <ul>
-        <li><strong>学习数据</strong>：可选择清除本机数据、清除云端数据，或两者同时清除；</li>
-        <li><strong>API Key</strong>：随时在本机删除，删除后停止后续调用；</li>
-        <li><strong>助手对话</strong>：可在应用内逐条删除。</li>
+        <li>应用数据采用 iOS 系统文件级保护（Data Protection）与原子写入机制，避免异常退出导致存档损坏。</li>
+        <li>敏感凭据（API Key）与学习数据物理隔离，独立存放于系统硬件级 Keychain。</li>
+        <li>全链路网络请求强制使用 TLS/HTTPS 传输加密；数据恢复与同步执行严格 Schema 版本校验，防止旧版本覆盖新版本数据。</li>
       </ul>
-      <p>应用<strong>没有</strong>“一键删除全部个人信息”的入口，因为数据分散在本机、你的 iCloud 私有数据库、Apple 的购买记录与 DeepSeek 的系统中，任何一方都无法代为删除其他位置的数据。</p>
-      <p>卸载应用或清除站点数据会删除本机记录，但<strong>不会</strong>删除 CloudKit 中的同步记录、Apple 的购买记录、已发送给 DeepSeek 的数据，也不会删除你已经导出到其他位置的备份文件。需要彻底清理时，请分别在这些位置操作。</p>
 
-      <h2 id="security">十五、安全</h2>
-      <p>应用与外部服务之间的通信使用 HTTPS。但请注意：本机存储未加密；CloudKit 私有数据库不是端到端加密；API Key 可能以明文保存在本机存储中。</p>
-      <p>保护这些数据主要依赖你的设备与系统账户安全。请设置锁屏密码或生物识别，开启系统级加密备份保护，不要在越狱设备或共享设备上保存 Key 与对话，并及时更新 iOS 与应用版本。</p>
+      <h2 id="p8">八、你如何管理、导出与删除个人信息</h2>
+      <p>你对自己的学习数据拥有完全控制权，可随时通过以下应用内路径直接行权，无需提交工单等待：</p>
+      <ul>
+        <li><strong>查阅与更正：</strong>前往「我的 → 点击头像或昵称」随时修改个人资料；前往「学习档案」随时查看与编辑历史心得。</li>
+        <li><strong>复制与导出（数据可携带权）：</strong>前往「我的 → 设置 → iCloud 同步（同步、备份与数据）→ 导出备份」，一键导出完整 JSON 存档。</li>
+        <li><strong>删除本机数据：</strong>前往「同步、备份与数据 → 清除数据」，可选择「仅清除本机学习记录」或「清除全部本机数据」。</li>
+        <li><strong>删除云端数据：</strong>前往「同步、备份与数据 → 删除云端数据」，可随时彻底清除私有 iCloud 中的同步记录，且不影响本机数据。</li>
+        <li><strong>删除 API Key：</strong>前往「小方 → 右上角设置」可随时一键清空钥匙串中的 DeepSeek API Key。</li>
+      </ul>
 
-      <h2 id="cross-border">十六、跨境处理</h2>
-      <p>Apple 与 DeepSeek 可能在中国大陆以外的地区存储或处理数据，具体地域、机制与保障措施按其各自的隐私政策与条款执行。你在使用 iCloud 同步或小方助手时，即表示你了解相关数据可能被传输至你所在地区以外的服务器处理。</p>
+      <h2 id="p9">九、未成年人个人信息保护</h2>
+      <p>我们高度重视未成年人的个人信息保护。若你未满 18 周岁，请在父母或其他法定监护人的陪同与指导下阅读本隐私政策并使用本应用；若你未满 14 周岁，在配置第三方 AI 接口或开启云同步前，必须先取得监护人的明确同意。由于本应用不设服务端账号，监护人可随时通过应用内「清除全部本机数据」及「删除云端数据」立即清空相关记录，或联系 <a href="mailto:breezeka@qq.com">breezeka@qq.com</a> 获取协助。</p>
 
-      <h2 id="minors">十七、未成年人</h2>
-      <p>Dartmos 面向零基础学习者，未成年人建议在监护人指导下使用。未满 14 周岁的用户，应在取得监护人同意后使用本应用及涉及第三方的功能。</p>
-      <p>请不要通过小方助手、附件或反馈邮件提交儿童的身份资料、照片或其他敏感信息。监护人如发现相关数据被提交，可联系 <a href="mailto:breezeka@qq.com">breezeka@qq.com</a> 请求处理；已发送给 DeepSeek 的内容需另行通过 DeepSeek 的渠道处理。</p>
+      <h2 id="p10">十、隐私政策的修订与通知</h2>
+      <p>随着产品功能演进或法律法规更新，我们可能适时修订本隐私政策，并在文档顶部更新版本号与生效日期。若涉及你的核心权利或数据处理方式的重大变更，我们将在应用内以显著方式提示。你在政策更新后继续使用本应用，即表示知悉并同意更新后的内容。</p>
 
-      <h2 id="changes">十八、政策更新与你的权利</h2>
-      <p>当功能、第三方服务或法律要求发生变化时，我们可能更新本政策，并在本页更新生效日期。涉及处理方式实质变化的版本，会在应用内或本页显著位置提示。</p>
-      <p>你可以通过上述邮箱行使查阅、更正、复制、删除个人信息与撤回同意的权利。我们会在核实请求后依法处理；对于无法由我们控制的数据（例如已发送给 DeepSeek 的内容、Apple 的购买记录与 iCloud 数据），我们会说明可行的处理途径。</p>
+      <h2 id="p11">十一、联系方式与申诉渠道</h2>
+      <p>如你对本隐私政策有任何疑问、建议或隐私安全投诉，请发送邮件至 <a href="mailto:breezeka@qq.com">breezeka@qq.com</a> 或通过应用内「设置 → 帮助与反馈」留言。我们将在收到后的 15 个工作日内完成核查与答复。</p>
 
-      <div class="legal-foot">
-        <p>本政策自 2026-12-06 起生效，适用于 Dartmos iOS 应用及本官网。</p>
-        <p>个人信息处理者：Dartmos 个人开发者 · 联系邮箱：<a href="mailto:breezeka@qq.com">breezeka@qq.com</a></p>
-      </div>
-
+      <p>同时可查阅：<a class="text-link" href="../terms/">《用户协议》</a> · <a class="text-link" href="../content/">《内容与 AI 说明》</a> · <a class="text-link" href="../support/">《技术支持》</a></p>
     </div>
   </div>
-
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -252,12 +166,13 @@
         <a href="../support/">技术支持</a>
         <a href="../privacy/">隐私政策</a>
         <a href="../terms/">用户协议</a>
+        <a href="../content/">内容与 AI 说明</a>
         <a href="mailto:breezeka@qq.com">breezeka@qq.com</a>
       </nav>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Dartmos 个人开发者</span>
-      <span>iPhone · iOS 15 或更高版本</span>
+      <span>政策版本 v2.0 · 生效日期 2026-12-16</span>
     </div>
   </div>
 </footer>

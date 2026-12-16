@@ -1,32 +1,32 @@
 :root {
   color-scheme: light dark;
-  --bg: #ffffff;
-  --ink: #1d1d1f;
-  --muted: #6e6e73;
-  --line: #d2d2d7;
-  --soft: #f5f5f7;
-  --inverse-bg: #1d1d1f;
-  --inverse-ink: #f5f5f7;
-  --inverse-muted: #a1a1a6;
-  --inverse-line: #424245;
+  --bg: #f5f4f1;
+  --ink: #202124;
+  --muted: #666662;
+  --line: #e1ded7;
+  --soft: #fffefa;
+  --inverse-bg: #1b1b1d;
+  --inverse-ink: #f5f4f1;
+  --inverse-muted: #b1b1ad;
+  --inverse-line: #363636;
   --max: 1120px;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
     "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --serif: Baskerville, "Iowan Old Style", "Palatino Linotype", Palatino,
-    Georgia, serif;
+  --serif: "Songti SC", Baskerville, "Iowan Old Style", "Palatino Linotype",
+    Palatino, Georgia, serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #000000;
-    --ink: #f5f5f7;
-    --muted: #a1a1a6;
-    --line: #5a5a5e;
-    --soft: #1d1d1f;
-    --inverse-bg: #f5f5f7;
-    --inverse-ink: #1d1d1f;
-    --inverse-muted: #6e6e73;
-    --inverse-line: #d2d2d7;
+    --bg: #101010;
+    --ink: #f0f0ee;
+    --muted: #b1b1ad;
+    --line: #363636;
+    --soft: #1b1b1b;
+    --inverse-bg: #f0f0ee;
+    --inverse-ink: #101010;
+    --inverse-muted: #666662;
+    --inverse-line: #e1ded7;
   }
 }
 

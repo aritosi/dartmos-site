@@ -1,17 +1,18 @@
 # Dartmos 官方网站
 
-Dartmos 的官网部署镜像，源文件维护在 `aritosi/Dartmos` 主仓库的 `website/` 目录。纯静态 HTML/CSS，无构建步骤、无后端、无 Cookie。
+Dartmos 的官网源码，随主仓库维护。纯静态 HTML/CSS，无构建步骤、无后端、无 Cookie。公开部署镜像位于 `aritosi/dartmos-site` 的 `main` 分支。
 
 ## 线上地址
 
 - 首页：https://aritosi.github.io/dartmos-site/
 - 技术支持：https://aritosi.github.io/dartmos-site/support/
-- 隐私政策：https://aritosi.github.io/dartmos-site/privacy/
-- 用户协议：https://aritosi.github.io/dartmos-site/terms/
+- 隐私政策（v2.0）：https://aritosi.github.io/dartmos-site/privacy/
+- 用户协议（v2.0）：https://aritosi.github.io/dartmos-site/terms/
+- 内容与 AI 说明（v2.0）：https://aritosi.github.io/dartmos-site/content/
 
 ## 部署
 
-本仓库的 `main` 分支根目录直接作为 GitHub Pages 源。同步主仓库 `website/` 后推送 `main`，Pages 自动构建。
+仓库 `aritosi/dartmos-site` 的 `main` 分支根目录直接作为 GitHub Pages 源。推送 `main` 后由 Pages 自动构建。
 
 ```bash
 git add .
